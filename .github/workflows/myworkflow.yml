@@ -29,11 +29,16 @@ jobs:
       - name: Run TestNG Suite
         run: mvn clean test -DsuiteXmlFile=testng.xml
 
+		- name: List generated reports
+		  if: always()
+		  run: |
+		    ls -R || true
+
 		- name: Upload TestNG Reports
 		  if: always()
 		  uses: actions/upload-artifact@v4
 		  with:
-		    name: test-reports
+		    name: TestNG-Reports
 		    path: |
 		      target/surefire-reports/**
 		      test-output/**
