@@ -12,17 +12,15 @@ import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class gitHubAction {
 	
-	@BeforeTest
-public  void intializa() {
-	 ChromeOptions options = new ChromeOptions();
-	 options.addArguments("--headless");
-	 options.addArguments("--no-sandbox");
-	options.addArguments("--disable-dev-shm-usage");
-	WebDriverManager.chromedriver().setup();
-	WebDriver driver = new ChromeDriver(options);
-	driver.get("https://www.google.com");
-	//Assert.assertEquals(driver.getTitle(), "Google");
-}
+	/*
+	 * @BeforeTest public void intializa() { ChromeOptions options = new
+	 * ChromeOptions(); options.addArguments("--headless");
+	 * options.addArguments("--no-sandbox");
+	 * options.addArguments("--disable-dev-shm-usage");
+	 * WebDriverManager.chromedriver().setup(); WebDriver driver = new
+	 * ChromeDriver(options); driver.get("https://www.google.com");
+	 * //Assert.assertEquals(driver.getTitle(), "Google"); }
+	 */
 	
 	@Test
 	
